@@ -1,0 +1,66 @@
+.shopcategory-banner{
+    display: block;
+    margin: 30px auto;
+    width: 100%;
+    position: relative;
+}
+
+.shopcategory-indexSort{
+    display: flex;
+    margin: 50px 170px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.shopcategory-sort{
+    padding: 10px 20px;
+    border-radius: 40px;
+    border: 1px solid #888;
+}
+.shopcategory-indexSort p span{
+    font-weight: 600;
+}
+.shopcategory-products{
+
+    margin: 20px 170px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    row-gap: 80px;
+}
+
+.shopcategory-loadmore{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 70px auto;
+    width: 200px;
+    height: 60px;
+    border-radius: 75px;
+    background: #ededed;
+    color: #272424;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.cont-box {
+    background: url(/src/assets/men-banner.webp);
+    display: flex;
+    background-size: cover;
+    background-position: top center;
+    padding: 100px 0;
+    height: 500px;
+    width: 100%;
+}
+
+.cat-left {
+    display: flex;
+    font-size: 75px;
+    width: 70%;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  padding: 5rem 3rem;
+}

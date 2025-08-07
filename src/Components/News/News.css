@@ -1,0 +1,140 @@
+.news-sec {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 80px 20px 0 20px;
+  text-align: center;
+}
+
+.news-sec h1 {
+  color: #171717;
+  font-size: 36px;
+  font-weight: 600;
+}
+
+.news-sec hr {
+  width: 200px;
+  height: 6px;
+  border-radius: 10px;
+  background: #252525;
+  margin-top: 10px;
+}
+
+.news-box {
+  padding: 40px 20px;
+  background-color: #fff;
+  width: 100%;
+}
+
+.blog-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.blog-card {
+  background-color: #f9f9f9;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  flex: 1 1 300px;
+  max-width: 350px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-4px);
+}
+
+.blog-img {
+  position: relative;
+}
+
+.blog-img img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.blog-date {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background-color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 14px;
+  line-height: 1.2;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.blog-content {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.blog-content h3 {
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0 0 10px;
+  color: #222;
+  letter-spacing: 0.5px;
+}
+
+.blog-content p {
+  font-size: 16px;
+  color: #666;
+  margin: 0 0 16px;
+  letter-spacing: 0.5px;
+  font-weight: 400;
+}
+
+.blog-content a {
+  font-weight: bold;
+  text-decoration: none;
+  color: black;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.blog-content a:hover {
+  color: #555;
+}
+
+/* Tablet */
+@media screen and (max-width: 1024px) {
+  .news-sec h1 {
+    font-size: 32px;
+  }
+  .blog-container {
+    gap: 25px;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+
+  .news-box {
+    padding: 20px 10px;
+  }
+
+  .blog-card {
+    max-width: 100%;
+    flex: 1 1 100%;
+  }
+
+  .news-sec {
+    padding-top: 50px;
+  }
+}
